@@ -1,3 +1,5 @@
+# Welcome to Franca wiki!
+
 This is the new Franca wiki. It is initially populated with the wiki pages from the outdated EclipseLabs site. We will add more information and documents in future.
 
 ## Forum ##
