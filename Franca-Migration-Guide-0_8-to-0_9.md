@@ -21,14 +21,14 @@ Some additional restrictions have been applied for struct, union and enumeration
   * the duplicate type check for unions respects base unions now
   * the duplicate name check for enumerations respects base enumerations now
 
-For details, see issues [70](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=70) and [89](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=89).
+For details, see issues [70](https://github.com/franca/franca/issues/70) and [89](https://github.com/franca/franca/issues/89).
 
 
 ### Names of interfaces and type collections ###
 
 The names of interfaces and type collections have to be simple identifiers starting with Franca 0.9.0. Previously, fully qualified names could be used. In order to adapt your interface definitions to this new restriction, put the first part of the former fully qualified name into the package declaration at the beginning of the Franca IDL file. Thus, the interface or type collection name as seen from the outside will not be changed.
 
-For details, see issue [73](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=73).
+For details, see issue [73](https://github.com/franca/franca/issues/73).
 
 
 ### Default values for enumerators ###
@@ -37,7 +37,7 @@ In former Franca versions, the default values for enumerators could only be spec
 
 We plan to remove the string value option in a later Franca version, so you should replace the default values by integer values while using 0.9.0.
 
-For details, see issue [52](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=52).
+For details, see issue [52](https://github.com/franca/franca/issues/52).
 
 
 ## For developers of back-end tools ##
@@ -59,10 +59,10 @@ In the model API, boolean flags have been implemented as nullable string attribu
 ### New model elements which should be handled ###
 
 For Franca 0.9.0, many backward-compatible IDL extensions have been introduced. Although the interface designers do not have to adapt their models, they might use those new features. Thus, code generators or transformations should take those new IDL features into account. Here is the list of these features:
-  * constants can now be defined, including initializer expressions (see issue [74](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=74)): new attribute `FTypeCollection.constants` and `FInterface.constants`
-  * extended way of defining default values for enumerators (see issue [52](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=52)): `FEnumerator.value` is an `AdditiveExpression` now (with an underlying typesystem). Use `ExpressionEvaluator.evaluateIntegerOrParseString` as a helper for computing the actual value.
-  * several extensions to Franca's contract syntax, especially the action language (see issue [55](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=55))
-  * new range-based integer types (see issue [18](https://code.google.com/a/eclipselabs.org/p/franca/issues/detail?id=18)): new attribute `FTypeRef.interval`. Check out `IntegerTypeConverter` as a preprocessor for existing backend tools, it will help converting range-based integer into existing predefined integer types.
+  * constants can now be defined, including initializer expressions (see issue [74](https://github.com/franca/franca/issues/74)): new attribute `FTypeCollection.constants` and `FInterface.constants`
+  * extended way of defining default values for enumerators (see issue [52](https://github.com/franca/franca/issues/52)): `FEnumerator.value` is an `AdditiveExpression` now (with an underlying typesystem). Use `ExpressionEvaluator.evaluateIntegerOrParseString` as a helper for computing the actual value.
+  * several extensions to Franca's contract syntax, especially the action language (see issue [55](https://github.com/franca/franca/issues/55))
+  * new range-based integer types (see issue [18](https://github.com/franca/franca/issues/18)): new attribute `FTypeRef.interval`. Check out `IntegerTypeConverter` as a preprocessor for existing backend tools, it will help converting range-based integer into existing predefined integer types.
 
 
 ## And how did the installation procedure of Franca change? ##
