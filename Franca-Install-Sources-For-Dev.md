@@ -4,7 +4,7 @@
 
 Franca comes as a set of Eclipse plugins, which are based on several features from Eclipse Modeling project. This guide gives a step-by-step procedure to install Franca sources. This might be necessary if you like to review them, make local changes or contribute to the Franca project.
 
-_For Franca users_: We don't recommend using the source installation. Please install Franca from the latest update site instead, which is much easier. See the [Franca Quick Install Guide](http://code.google.com/a/eclipselabs.org/p/franca/wiki/FrancaQuickInstallGuide) for detailed instructions.
+_For Franca users_: We don't recommend using the source installation. Please install Franca from the latest update site instead, which is much easier. See the [Franca Quick Install Guide](https://github.com/franca/franca/wiki/Franca-Quick-Install-Guide) for detailed instructions.
 
 
 ## How to install Franca sources ##
@@ -17,16 +17,16 @@ Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions m
   1. Install the Xpect framework (current version 0.1.0) from [this update site](http://www.xpect-tests.org/updatesite/nightly/) via _Help > Install new software..._.
   1. Franca depends on some additional Eclipse plugin packages. Install them now.
     * _D-Bus Introspection_ support: There is an update site on the [dbus-emf-model homepage](https://github.com/kbirken/dbus-emf-model). Install the model.emf.dbusxml plugin via _Help > Install new software..._.
-    * For the _Franca UI Add-ons_: Install the _Graphical Editing Framework Zest Visualization Toolkit_ feature of the _GEF4 Zest_ open-source project. Select _Help > Install new software..._ and choose the following update site: [GEF4 Zest](http://download.eclipse.org/tools/gef/gef4/updates/integration).
-  1. Get a local copy of the _Franca git repository_ from here: https://code.google.com/a/eclipselabs.org/p/franca/source/checkout
+    * For the _Franca UI Add-ons_: Install the _KIELER Lightweight Diagrams - Developer Resources & Examples_ feature of the _KIELER_ open-source framework. Select _Help > Install new software..._ and choose the following update  site: [KIELER Nightly](http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly).
+  1. Get a local copy of the _Franca git repository_ from here: _https://github.com/franca/franca_
   1. Import the Eclipse projects from your local repository into your Eclipse workspace via _File > Import..._, _General > Existing Projects into Workspace..._
     * Ensure that _Copy projects into workspace_ is not checked.
     * You don't have to import the example project _org.franca.examples.basic_ and all other projects with prefix _org.franca.examples_
   1. If you want to use _Maven Integration for Eclipse_ (M2E) on a _Windows_ system:
     * On a _Windows_ system, you might have to reconfigure the location of your local Maven repository. By default, it will be located in the user's home directory, which usually contains a path segment like _Documents and Settings_. The whitespaces in the repository path will spoil the Maven build due to some limitations in the toolchain. Thus, you should provide a _settings.xml_ file with an entry similar to the following:
-```
-<localRepository>C:/maven_repository</localRepository>
-```
+      ```
+      <localRepository>C:/maven_repository</localRepository>
+      ```
   1. Locate the target file _franca-luna.target_ in the _releng/org.franca.targetplatform_ project and open it. The target platform should be resolved now (this will take a while). After resolving is done, select _Set as target platform_ in the target platform editor window.
   1. Trigger maven build of all Franca plugins (starting from _org.franca.parent/pom.xml_, _Run As..._ from context menu).
     * Enter _clean install_ in the _Goals_ field.
@@ -42,4 +42,4 @@ Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions m
 
 ## Where to go from here ##
 
-See the _Getting Started_ in the Franca User Guide for more information and where to go from here. You now will be able to do changes on the Franca sources and run/debug them using the Eclipse Runtime Instance. You should be familiar with _git_ in order to manage your changes and finally trigger a _pull_ proposal.
+See the _Getting Started_ in the Franca User Guide for more information and where to go from here. You now will be able to do changes on the Franca sources and run/debug them using the Eclipse Runtime Instance. You should be familiar with _git_ in order to manage your changes and finally trigger a _pull_ request on github.
