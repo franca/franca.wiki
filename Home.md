@@ -22,7 +22,7 @@ Franca developers may have a look at [Install Franca sources](https://github.com
 
 ## Misc ##
 
-There is an [online Franca presentation](http://ftp.itemis.de/presentations/franca_std/) available.
+There is an [online Franca presentation](https://projects.itemis.de/html/web-presentations/kbi/std/franca_std/) available.
 This can also be used nicely from smartphones and tablets.
 
 The Franca framework has been built using the open source projects [EMF](http://www.eclipse.org/emf), [Xtext](http://www.xtext.org) and [Xtend](http://xtend-lang.org). Thanks to all committers of those projects for their great and helpful contributions!
