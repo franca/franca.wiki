@@ -5,6 +5,7 @@ This is the new Franca wiki. It is initially populated with the wiki pages from 
 ## Installation ##
 
 Franca users should visit the [Quick Install Guide](https://github.com/franca/franca/wiki/Franca-Quick-Install-Guide).
+If you are switching from Franca 0.8.x to a more recent Franca version, the [Franca Migration Guide 0.8 to 0.9](https://github.com/franca/franca/wiki/Franca-Migration-Guide-0_8-to-0_9) might be helpful.
 
 ## Franca use cases ##
 
