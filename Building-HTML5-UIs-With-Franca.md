@@ -13,7 +13,7 @@ Franca's _org.franca.generators_ project offers JavaScript generators for the cl
 
 The server side implementation is based on the _node.js_ framework. In an embedded product, one would likely not use a JavaScript server side, but a C++ implementation instead. See below (section _Next steps_) for some details on this solution.
 
-You can find the JS generators for client-side and server-side in the [Franca git repo](http://code.google.com/a/eclipselabs.org/p/franca/source/browse/#git%2Fplugins%2Forg.franca.generators%2Fsrc%2Forg%2Ffranca%2Fgenerators%2Fwebsocket/). This is not part of a Franca release yet, but is planned to be part of Franca 0.9.0.
+You can find the JS generators for client-side and server-side in the [Franca git repo](https://github.com/franca/franca/tree/master/plugins/org.franca.generators/src/org/franca/generators/websocket). This is available since Franca 0.9.0.
 
 The generators currently support attributes, methods and broadcasts (and enumerations...).
 The generated code does not care about data types, because both parts (client and server) are in JS and thus we can use JSON without any further marshalling/demarshalling.
@@ -27,11 +27,11 @@ Franca provides an example project which can be used to quickly set up a showcas
 
 Here is a screenshot of the example project:
 
-![http://franca.eclipselabs.org.codespot.com/git/docs/resources/WebsocketExample.png](http://franca.eclipselabs.org.codespot.com/git/docs/resources/WebsocketExample.png)
+![https://github.com/franca/franca/blob/master/docs/resources/WebsocketExample.png](https://github.com/franca/franca/blob/master/docs/resources/WebsocketExample.png)
 
 The "server" folder contains the server-side and a README. You have to run the _WebsocketGenTest_ JUnit test in order to generate the JS code for server and client side from _SimpleUI.fidl_. The example server starts a poor-man's HTTP server on port 8080 (hosting the static parts for the client) and a WebSocket server on port 9000.
 
-The example project sources are located in examples/[org.franca.examples.websockets](http://code.google.com/a/eclipselabs.org/p/franca/source/browse/#git%2Fexamples%2Forg.franca.examples.websockets/).
+The example project sources are located in examples/[org.franca.examples.websockets](https://github.com/franca/franca/tree/master/examples/org.franca.examples.websockets).
 
 ## Extended example project ##
 
