@@ -1,5 +1,3 @@
-# Franca Quick Install Guide
-
 ## Overview
 
 Franca comes as a set of Eclipse plugins, which are based on several features from
