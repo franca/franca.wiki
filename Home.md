@@ -5,12 +5,19 @@ This is the new Franca wiki. It is initially populated with the wiki pages from 
 ## Installation ##
 
 Franca users should visit the [Quick Install Guide](https://github.com/franca/franca/wiki/Franca-Quick-Install-Guide).
-Franca developers may have a look at [Install Franca sources](https://github.com/franca/franca/wiki/Franca-Install-Sources-For-Dev).
+
+## Franca use cases ##
+
+Franca can be used for building HTML5 UIs, see [Building HTML5 UIs with Franca](https://github.com/franca/franca/wiki/Building-HTML5-UIs-With-Franca).
 
 ## Forum ##
 
 For feedback and discussions around Franca there is a
 Franca forum at Google Groups, see http://groups.google.com/group/franca-framework.
+
+## For developers ##
+
+Franca developers may have a look at [Install Franca sources](https://github.com/franca/franca/wiki/Franca-Install-Sources-For-Dev).
 
 ## Misc ##
 
