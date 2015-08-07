@@ -43,7 +43,7 @@ Due to dependency issues, the Add-ons feature cannot be installed for Franca 0.9
 ### Franca 0.9.0 and earlier
 
 The Add-ons feature of Franca 0.9.0 and earlier versions depends on GEF4/Zest (instead of the KIELER framework). Therefore, the following instructions apply for installation of Add-ons for 0.9.0 and earlier:
-  * Install the _Graphical Editing Framework Zest Visualization Toolkit_ feature of the _GEF4 Zest_ open-source project. Select _Help > Install new software..._ and choose the following update site: [GEF4 Zest](http://franca.github.io/franca/update_site/thirdparty). Note: Franca 0.9.0 or earlier will not install with GEF4 Zest versions 0.1.0.201312280305 or later; hence select 0.1.0.201312280305 (this is actually the only release of GEF4 available here).
+  * Install the _Graphical Editing Framework Zest Visualization Toolkit_ feature of the _GEF4 Zest_ open-source project. Select _Help > Install new software..._ and choose the following update site: _http://franca.github.io/franca/update_site/thirdparty_. GEF4 release 0.1.0.201312280305 provided by this update side is compatible with Franca 0.9.0 or earlier.
 
 Note that this will only install with Eclipse version Kepler and earlier.
 
