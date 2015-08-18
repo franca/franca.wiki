@@ -13,7 +13,6 @@ On this page you find an overview of the compatibility restrictions between Fran
 | 0.9.1   |3.1.2, 3.1.3      |        | (2)         |
 | 0.9.2   |                  |        | (3)         |
 | 0.10.0  |planned           |        |             |
-|---------|------------------|--------|-------------|
 
 ### Remarks
 
