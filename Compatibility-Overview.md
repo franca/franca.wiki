@@ -26,7 +26,7 @@ On this page you find an overview of the compatibility restrictions between Fran
 
 5. It has to be checked yet if IoNAS UI works with Franca 0.10.0.
 
-6. Regarding Franca IDL, there usually will be no problem to use old models (fidl-files) with newer versions of Franca and CommonAPI. In 0.9.0 and 0.10.0, only a small number of non-backward-compatible changes have been introduced for the IDL, concerning mostly corner cases. Look for the tag "* IDL" in the [Franca Releases Overview](https://drive.google.com/drive/u/1/folders/0B7JseVbR6jvhYlMweTRZUjFpVXc) document to find all these changes.
+6. Regarding Franca IDL, there usually will be no problem to use old models (fidl-files) with newer versions of Franca and CommonAPI. In 0.9.0 and 0.10.0, only a small number of non-backward-compatible changes have been introduced for the IDL, concerning mostly corner cases. Look for the tag "* IDL" in the [Franca Release History](https://drive.google.com/file/d/0B7JseVbR6jvhS2N2YVZsckdYN00/view?usp=sharing) document to find all these changes.
 
 ## Franca versioning scheme
 
