@@ -36,6 +36,8 @@ If you have an old Franca User Guide, it might contain installation instructions
 
 ## Installing older versions
 
+In general, see the [Compatibility Overview](https://github.com/franca/franca/wiki/Compatibility-Overview) page for more information about Franca versions and the compatibility to CommonAPI and other Franca-related products.
+
 ### Franca 0.9.1
 
 Due to dependency issues, the Add-ons feature cannot be installed for Franca 0.9.1, see [issue 142](https://github.com/franca/franca/issues/142) for more information.
