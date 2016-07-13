@@ -15,9 +15,6 @@ Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions m
     * Note: Franca is using Java 7. Please ensure that Eclipse is both running with a JDK7 installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
   1. Install support for Xtext-related unit tests from [this update site](http://xtext-utils.eclipselabs.org.codespot.com/git.distribution/releases/unittesting-0.9.x) via _Help > Install new software..._.
   1. Install the Xpect framework (current version 0.1.0) from [this update site](http://www.xpect-tests.org/updatesite/nightly/) via _Help > Install new software..._.
-  1. Franca depends on some additional Eclipse plugin packages. Install them now.
-    * _D-Bus Introspection_ support: There is an update site on the [dbus-emf-model homepage](https://github.com/kbirken/dbus-emf-model). Install the model.emf.dbusxml plugin via _Help > Install new software..._.
-    * For the _Franca UI Add-ons_: Install the _KIELER Lightweight Diagrams - Developer Resources & Examples_ feature of the _KIELER_ open-source framework. Select _Help > Install new software..._ and choose the following update  site: _http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly_.
   1. Get a local copy of the _Franca git repository_ from here: _https://github.com/franca/franca_
   1. Import the Eclipse projects from your local repository into your Eclipse workspace via _File > Import..._, _General > Existing Projects into Workspace..._
     * Ensure that _Copy projects into workspace_ is not checked.
