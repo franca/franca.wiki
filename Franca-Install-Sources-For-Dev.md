@@ -11,8 +11,8 @@ _For Franca users_: We don't recommend using the source installation. Please ins
 
 Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions might depend on your local configuration (proxy setting, etc.). Pls report issues for these instructions, if you run into problems during the installation.
 
-  1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Luna_ from [here](https://eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/lunar) and install it.
-    * Note: Franca is using Java 6. Please ensure that Eclipse is both running with a JDK1.6.x installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
+  1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Mars 2_ from [here](https://www.eclipse.org/downloads/packages/release/Mars/2) and install it.
+    * Note: Franca is using Java 7. Please ensure that Eclipse is both running with a JDK7 installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
   1. Install support for Xtext-related unit tests from [this update site](http://xtext-utils.eclipselabs.org.codespot.com/git.distribution/releases/unittesting-0.9.x) via _Help > Install new software..._.
   1. Install the Xpect framework (current version 0.1.0) from [this update site](http://www.xpect-tests.org/updatesite/nightly/) via _Help > Install new software..._.
   1. Franca depends on some additional Eclipse plugin packages. Install them now.
