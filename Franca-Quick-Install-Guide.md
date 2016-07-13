@@ -16,17 +16,17 @@ Install Franca from scratch by following these steps:
 2. Start _eclipse.exe_ and create a new workspace.
 
 3. Some Franca extensions depend on additional Eclipse plugin packages. Install them now, if you plan to install the extension.
-  * For _D-Bus Introspection_ support: There is an update site on the [dbus-emf-model homepage](https://github.com/kbirken/dbus-emf-model). Install the model.emf.dbusxml plugin via _Help > Install new software..._ using the following update site link: _http://kbirken.github.io/dbus-emf-model/releases/_ (this won't work in the browser). Use Franca 0.9.2 together with dbus-emf-model 0.8.0.
   * For the _Franca UI Add-ons_: Install the _KIELER Lightweight Diagrams - Developer Resources & Examples_ feature of the _KIELER_ open-source framework. Select _Help > Install new software..._ and choose the following update  site: _http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly_. Note: Installing the Add-ons feature of older Franca versions (0.9.1 or earlier) requires a different installation, see section _Installing older versions_ below.
+  * For _D-Bus Introspection_ support: There is an update site on the [dbus-emf-model homepage](https://github.com/kbirken/dbus-emf-model). Install the model.emf.dbusxml plugin via _Help > Install new software..._ using the following update site link: _http://kbirken.github.io/dbus-emf-model/releases/_ (this won't work in the browser). Use Franca 0.9.2 together with dbus-emf-model 0.8.0.
 
 4. [Download](https://googledrive.com/host/0B7JseVbR6jvhazEtRDVsSk9mX1k) the latest Franca update site archive from the _Releases_ folder on Google Drive. Alternatively, there is an online p2 repository [http://franca.github.io/franca/update_site/releases](http://franca.github.io/franca/update_site/releases) (note that the link does not work in the browser, only within Eclipse and other p2 clients).
 
 5. Select _Help > Install New Software ..._, click _Add_ and select _Archive..._. Open the zipped update site downloaded before and complete the installation process.
   * For Franca 0.8.x and earlier: Install the feature _Franca Feature_.
   * For Franca 0.9.x and later: Install the features _Franca Runtime_ and _Franca UI_.
-  * Optionally install the features _Franca D-Bus support_ and _Franca D-Bus support UI_. Refer to the Franca User Guide for more information on this feature.
   * Optionally install the _Franca User Interface Add-ons_. This will provide a graphical view for Franca interface contracts.
-  * For all features, you may install the SDK version instead the non-SDK version in order to additionally get the source code (useful for debugging and diving deeper into the Franca implementation).
+  * Optionally install the features _Franca D-Bus support_ and _Franca D-Bus support UI_. Refer to the Franca User Guide for more information on this feature.
+  * For all available features you may install the SDK version instead the non-SDK version in order to additionally get the source code (useful for debugging and diving deeper into the Franca implementation).
 
 6. Ready! Now you may create a new empty project in your workspace, add some files with extension *.fidl* and edit them with Franca's IDL editor.
 
