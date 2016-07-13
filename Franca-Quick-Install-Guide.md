@@ -30,7 +30,8 @@ Install Franca from scratch by following these steps:
   * Optionally install the features _Franca D-Bus support_ and _Franca D-Bus support UI_. Refer to the Franca User Guide for more information on this feature.
   * Optionally install the features _Franca OMG IDL support_ and _Franca OMG IDL support UI_. Refer to the Franca User Guide for more information on this feature.
   * Optionally install the features _Franca Google Protobuf support_ and _Franca Google Protobuf support UI_. Refer to the Franca User Guide for more information on this feature.
-  * For all available features you may install the SDK version instead the non-SDK version in order to additionally get the source code (useful for debugging and diving deeper into the Franca implementation).
+
+  For all available features you may install the SDK version instead the non-SDK version in order to additionally get the source code (useful for debugging and diving deeper into the Franca implementation).
 
 6. Ready! Now you may create a new empty project in your workspace, add some files with extension *.fidl* and edit them with Franca's IDL editor.
 
