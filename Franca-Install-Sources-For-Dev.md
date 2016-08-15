@@ -13,7 +13,7 @@ Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions m
 
   1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Mars 2_ from [here](https://www.eclipse.org/downloads/packages/release/Mars/2) and install it.
     * Note: Franca is using Java 7. Please ensure that Eclipse is both running with a JDK7 installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
-  1. Install support for Xtext-related unit tests from [this update site](http://xtext-utils.eclipselabs.org.codespot.com/git.distribution/releases/unittesting-0.9.x) via _Help > Install new software..._.
+  1. Install support for Xtext-related unit tests from [this update site](http://franca.github.io/franca/update_site/thirdparty) via _Help > Install new software..._.
   1. Install the Xpect framework (current version 0.1.0) from [this update site](http://www.xpect-tests.org/updatesite/nightly/) via _Help > Install new software..._.
   1. Get a local copy of the _Franca git repository_ from here: _https://github.com/franca/franca_
   1. Import the Eclipse projects from your local repository into your Eclipse workspace via _File > Import..._, _General > Existing Projects into Workspace..._
