@@ -21,7 +21,7 @@ Install Franca from scratch by following these steps:
   * For _OMG IDL_ support: Install the _idl4emf_ package via _Help > Install new software..._ using the following update site link: _http://franca.github.io/franca/update_site/thirdparty_ (this won't work in the browser). Deactivate option _Group items by category_ if the item _idl4emf_ is not visible.
   * For _Google Protobuf_ support: Install the _Protobuf Buffer Editor_ package via _Help > Install new software..._ using the following update site link: _http://franca.github.io/franca/update_site/thirdparty_ (this won't work in the browser). Deactivate option _Group items by category_ if the item _Protobuf Buffer Editor_ is not visible.
 
-4. [Download](https://googledrive.com/host/0B7JseVbR6jvhazEtRDVsSk9mX1k) the latest Franca update site archive from the _Releases_ folder on Google Drive. Alternatively, there is an online p2 repository [http://franca.github.io/franca/update_site/releases](http://franca.github.io/franca/update_site/releases) (note that the link does not work in the browser, only within Eclipse and other p2 clients).
+4. [Download](https://drive.google.com/drive/folders/0B7JseVbR6jvhazEtRDVsSk9mX1k) the latest Franca update site archive from the _Releases_ folder on Google Drive. Alternatively, there is an online p2 repository [http://franca.github.io/franca/update_site/releases](http://franca.github.io/franca/update_site/releases) (note that the link does not work in the browser, only within Eclipse and other p2 clients).
 
 5. Select _Help > Install New Software ..._, click _Add_ and select _Archive..._. Open the zipped update site downloaded before and complete the installation process.
   * For Franca 0.8.x and earlier: Install the feature _Franca Feature_.
