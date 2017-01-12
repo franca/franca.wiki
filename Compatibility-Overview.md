@@ -10,9 +10,10 @@ On this page you find an overview of the compatibility restrictions between Fran
 | 0.8.10  |2.1.6 and earlier |           | (1)           |
 | 0.8.11  |2.1.6 and earlier |           | (1)           |
 | 0.9.0   |3.1.1             | 0.7.0     | (1), (6)      |
-| 0.9.1   |3.1.2 to 3.1.5    | 0.7.0     | (2), (3), (7) |
+| 0.9.1   |3.1.2 to 3.1.10   | 0.7.0     | (2), (3), (7) |
 | 0.9.2   |                  | 0.7.0     | (4)           |
 | 0.10.0  |not yet supported | 0.7.0 (?) | (5), (6)      |
+| 0.11.0  |not yet supported | 0.7.0 (?) | (5), (6)      |
 
 ### Remarks
 
@@ -24,11 +25,11 @@ On this page you find an overview of the compatibility restrictions between Fran
 
 4. Caveat: 0.9.2 is _not_ a drop-in replacement for 0.9.1, although the version number indicates this. This is a known issue with 0.9.2. The IDL is still compatible, but some changes in the Java accessor generator for Franca deployment specifications might not compatible to client code written against APIs generated with 0.9.1. In particular, there is no CommonAPI release compatible with 0.9.2.
 
-5. It has to be checked yet if IoNAS UI works with Franca 0.10.0.
+5. It has to be checked yet if IoNAS UI works with Franca 0.10.0 and later.
 
-6. Regarding Franca IDL, there usually will be no problem to use old models (fidl-files) with newer versions of Franca and CommonAPI. In 0.9.0 and 0.10.0, only a small number of non-backward-compatible changes have been introduced for the IDL, concerning mostly corner cases. Look for the tag "* IDL" in the [Franca Release History](https://drive.google.com/file/d/0B7JseVbR6jvhS2N2YVZsckdYN00/view?usp=sharing) document to find all these changes.
+6. Regarding Franca IDL, there usually will be no problem to use old models (fidl-files) with newer versions of Franca and CommonAPI. In 0.9.0 and later, only a small number of non-backward-compatible changes have been introduced for the IDL, concerning mostly corner cases. Look for the tag "* IDL" in the [Franca Release History](https://drive.google.com/file/d/0B7JseVbR6jvhS2N2YVZsckdYN00/view?usp=sharing) document to find all these changes.
 
-7. This combination is currently recommended, if you are using CommonAPI C++ in conjunction with Franca (and also IoNAS UI). Because this combination contains CommonAPI C++ 3.1.3, you can use both the D-Bus backend as well as the SOME/IP backend (with the open-source vSomeIP stack). For IoNAS, use Artop 4.1.1.
+7. This combination is currently recommended, if you are using CommonAPI C++ in conjunction with Franca (and also IoNAS UI). Because this combination contains CommonAPI C++ 3.1.x, you can use both the D-Bus backend as well as the SOME/IP backend (with the open-source vSomeIP stack). For IoNAS, use Artop 4.1.1.
 
 ## Franca versioning scheme
 
