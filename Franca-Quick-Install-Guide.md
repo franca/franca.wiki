@@ -9,7 +9,7 @@ site from the *Download* section.
 
 Install Franca from scratch by following these steps:
 
-1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Mars 2_ from [here](https://www.eclipse.org/downloads/packages/release/Mars/2) and install it.
+1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Oxygen 2_ from [here](https://www.eclipse.org/downloads/packages/release/Oxygen/2) and install it.
   * Note: Franca works best with Java 8. But most features will also work with Java 7 or even 6. Note for developers: Running Franca's maven build currently has issues with Java 8, use Java 7 if you experience problems.
   * This installation will also work with different Eclipse distributions, e.g. the _Eclipse Modeling Tools_ distribution or some proprietary IDE compilation. In some cases, it might be needed to add _http://download.itemis.com/updates/releases_ to the list of available sites (select _Window > Preferences... > Install/Update > Available Software Sites_). Afterwards you might have to install "Eclipse Xtend" (latest 2.8.x release) from Eclipse Marketplace.
 
