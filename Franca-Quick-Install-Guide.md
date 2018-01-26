@@ -10,8 +10,8 @@ site from the *Download* section.
 Install Franca from scratch by following these steps:
 
 1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Oxygen 2_ from [here](https://www.eclipse.org/downloads/packages/release/Oxygen/2) and install it.
-  * Note: Franca works best with Java 8. But most features will also work with Java 7 or even 6. Note for developers: Running Franca's maven build currently has issues with Java 8, use Java 7 if you experience problems.
-  * This installation will also work with different Eclipse distributions, e.g. the _Eclipse Modeling Tools_ distribution or some proprietary IDE compilation. In some cases, it might be needed to add _http://download.itemis.com/updates/releases_ to the list of available sites (select _Window > Preferences... > Install/Update > Available Software Sites_). Afterwards you might have to install "Eclipse Xtend" (latest 2.8.x release) from Eclipse Marketplace.
+  * Note: Franca works best with Java 8. But most features will also work with Java 7.
+  * This installation will also work with different Eclipse distributions, e.g. the _Eclipse Modeling Tools_ distribution or some proprietary IDE compilation. In some cases, it might be needed to add _http://download.itemis.com/updates/releases_ to the list of available sites (select _Window > Preferences... > Install/Update > Available Software Sites_). Afterwards you might have to install "Eclipse Xtend" (latest 2.11.x release) from Eclipse Marketplace.
 
 2. Start _eclipse.exe_ and create a new workspace.
 
@@ -26,7 +26,6 @@ Install Franca from scratch by following these steps:
 4. [Download](https://drive.google.com/drive/folders/0B7JseVbR6jvhazEtRDVsSk9mX1k) the latest Franca update site archive from the _Releases_ folder on Google Drive. Alternatively, there is an online p2 repository [http://franca.github.io/franca/update_site/releases](http://franca.github.io/franca/update_site/releases) (note that the link does not work in the browser, only within Eclipse and other p2 clients).
 
 5. Select _Help > Install New Software ..._, click _Add_ and select _Archive..._. Open the zipped update site downloaded before and complete the installation process.
-  * For Franca 0.8.x and earlier: Install the feature _Franca Feature_.
   * For Franca 0.9.x and later: Install the features _Franca Runtime_ and _Franca UI_.
   * Optionally install the _Franca User Interface Add-ons_. This will provide a graphical view for Franca interface contracts.
   * Optionally install the features _Franca D-Bus support_ and _Franca D-Bus support UI_. Refer to the Franca User Guide for more information on this feature.
