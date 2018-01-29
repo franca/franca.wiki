@@ -16,9 +16,7 @@ Install Franca from scratch by following these steps:
 2. Start _eclipse.exe_ and create a new workspace.
 
 3. Some Franca extensions depend on additional Eclipse plugin packages. Install them now, if you plan to install the extension.
-  * For the _Franca UI Add-ons_: You need two features of the _KIELER_ open-source framework. Select _Help > Install new software..._ and choose the following update site: _http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release_pragmatics_2016-02_. Install the following features from this update site (for installing this with older Franca versions, see section _Installing older versions_ below):
-    * feature _KIELER Lightweight Diagrams - Developer Resources & Examples_, version 0.8.x (Franca will not install with KIELER 0.9 or later)
-    * feature _KIELER Lightweight Diagrams Generic Diagram View_, version 0.2.0.
+  * For the _Franca UI Add-ons_: You need a features of the _KIELER_ open-source framework. Select _Help > Install new software..._ and choose the following update site: _http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release_pragmatics_2017-02-04_. Install the feature _KIELER Lightweight Diagrams - Developer Resources & Examples_, version 0.42.2 or later from this update site (for installing this with older Franca versions, see section _Installing older versions_ below). This will force the installation of ELK (Eclipse Layout Kernel).
   * For _D-Bus Introspection_ support: There is an update site on the [dbus-emf-model homepage](https://github.com/kbirken/dbus-emf-model). Install the model.emf.dbusxml plugin via _Help > Install new software..._ using the following update site link: _http://kbirken.github.io/dbus-emf-model/releases/_ (this won't work in the browser). Use Franca 0.9.2 together with dbus-emf-model 0.8.0.
   * For _OMG IDL_ support: Install the _idl4emf_ package via _Help > Install new software..._ using the following update site link: _http://franca.github.io/franca/update_site/thirdparty_ (this won't work in the browser). Deactivate option _Group items by category_ if the item _idl4emf_ is not visible.
   * For _Google Protobuf_ support: Install the _Protobuf Buffer Editor_ package via _Help > Install new software..._ using the following update site link: _http://franca.github.io/franca/update_site/thirdparty_ (this won't work in the browser). Deactivate option _Group items by category_ if the item _Protobuf Buffer Editor_ is not visible.
@@ -42,6 +40,12 @@ If you have an old Franca User Guide, it might contain installation instructions
 ## Installing older versions
 
 In general, see the [Compatibility Overview](https://github.com/franca/franca/wiki/Compatibility-Overview) page for more information about Franca versions and the compatibility to CommonAPI and other Franca-related products.
+
+### Franca 0.10.x and 0.11.x
+
+The Add-ons feature of Franca 0.10.x and 0.11.x requires two features _KIELER_ open-source framework. Select _Help > Install new software..._ and choose the following update site: _http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release_pragmatics_2016-02_. Install the following features from this update site:
+    * feature _KIELER Lightweight Diagrams - Developer Resources & Examples_, version 0.8.x (Franca 0.10.x and 0.11.x will not install with KIELER 0.9 or later)
+    * feature _KIELER Lightweight Diagrams Generic Diagram View_, version 0.2.0.
 
 ### Franca 0.9.1
 
