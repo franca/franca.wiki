@@ -1,6 +1,6 @@
 ## Introduction
 
-On this page you find an overview of the compatibility restrictions between Franca, [CommonAPI C++](https://genivi.github.io/capicxx-core-tools/) and [IoNAS UI](http://projects.genivi.org/ionas-ui/). This will be extended in future as new versions are released. There might be also more columns in the table, if new Franca-related products and tools show up.
+On this page you find an overview of the compatibility restrictions between Franca, [CommonAPI C++](https://genivi.github.io/capicxx-core-tools/) and [IoNAS UI](https://github.com/GENIVI/ionas-hmi). This will be extended in future as new versions are released. There might be also more columns in the table, if new Franca-related products and tools show up.
 
 ## Compatibility Overview
 
