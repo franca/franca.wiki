@@ -25,6 +25,7 @@ Install Franca from scratch by following these steps:
 
 5. Select _Help > Install New Software ..._, click _Add_ and select _Archive..._. Open the zipped update site downloaded before and complete the installation process.
   * For Franca 0.9.x and later: Install the features _Franca Runtime_ and _Franca UI_.
+  * Optionally install the _Franca Providers Deployment_ (since Frana 0.13.0). This will provide the provider/instance deployment extension. In Franca 0.12.0 or earlier this was a mandatory part of the _Franca Runtime_ feature.
   * Optionally install the _Franca User Interface Add-ons_. This will provide a graphical view for Franca interface contracts.
   * Optionally install the features _Franca D-Bus support_ and _Franca D-Bus support UI_. Refer to the Franca User Guide for more information on this feature.
   * Optionally install the features _Franca OMG IDL support_ and _Franca OMG IDL support UI_. Refer to the Franca User Guide for more information on this feature.
