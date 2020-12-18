@@ -12,6 +12,7 @@ _For Franca users_: We don't recommend using the source installation. Please ins
 Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions might depend on your local configuration (proxy setting, etc.). Pls report issues for these instructions, if you run into problems during the installation.
 
   1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Photon_ from [here](https://www.eclipse.org/downloads/packages/index.php) and install it.
+    * You may also use the [Eclipse Installer](https://www.eclipse.org/downloads/packages/installer).
     * Note: Franca is using Java 8. Please ensure that Eclipse is both running with a JDK8 installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
   1. Install support for Xtext-related unit tests from [this update site](http://franca.github.io/franca/update_site/thirdparty) via _Help > Install new software..._. Pick _Eclipse Labs Xtext Testing Utilities_.
   1. Install the Xpect framework (current version 0.2.0) from [this update site](http://www.xpect-tests.org/updatesite/nightly/) via _Help > Install new software..._.
