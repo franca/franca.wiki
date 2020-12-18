@@ -12,29 +12,29 @@ _For Franca users_: We don't recommend using the source installation. Please ins
 Remark: As a complex setup is involved (Eclipse, maven, ...), the instructions might depend on your local configuration (proxy setting, etc.). Pls report issues for these instructions, if you run into problems during the installation.
 
   1. Download the distribution _Eclipse IDE for Java and DSL Developers_ for _Eclipse Photon_ from [here](https://www.eclipse.org/downloads/packages/index.php) and install it.
-    * You may also use the [Eclipse Installer](https://www.eclipse.org/downloads/packages/installer).
-    * Note: Franca is using Java 8. Please ensure that Eclipse is both running with a JDK8 installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
+     * You may also use the [Eclipse Installer](https://www.eclipse.org/downloads/packages/installer).
+     * Note: Franca is using Java 8. Please ensure that Eclipse is both running with a JDK8 installation and uses the appropriate compiler compliance level ( select _Window > Preferences... > Java > Compiler_)
   1. Install support for Xtext-related unit tests from [this update site](http://franca.github.io/franca/update_site/thirdparty) via _Help > Install new software..._. Pick _Eclipse Labs Xtext Testing Utilities_.
   1. Install the Xpect framework (current version 0.2.0) from [this update site](http://www.xpect-tests.org/updatesite/nightly/) via _Help > Install new software..._.
   1. Get a local copy of the _Franca git repository_ from here: _https://github.com/franca/franca_
   1. Import the Eclipse projects from your local repository into your Eclipse workspace via _File > Import..._, _General > Existing Projects into Workspace..._
-    * Ensure that _Copy projects into workspace_ is not checked.
-    * You don't have to import the example project _org.franca.examples.basic_ and all other projects with prefix _org.franca.examples_
+     * Ensure that _Copy projects into workspace_ is not checked.
+     * You don't have to import the example project _org.franca.examples.basic_ and all other projects with prefix _org.franca.examples_
   1. If you want to use _Maven Integration for Eclipse_ (M2E) on a _Windows_ system:
-    * On a _Windows_ system, you might have to reconfigure the location of your local Maven repository. By default, it will be located in the user's home directory, which usually contains a path segment like _Documents and Settings_. The whitespaces in the repository path will spoil the Maven build due to some limitations in the toolchain. Thus, you should provide a _settings.xml_ file with an entry similar to the following:
+     * On a _Windows_ system, you might have to reconfigure the location of your local Maven repository. By default, it will be located in the user's home directory, which usually contains a path segment like _Documents and Settings_. The whitespaces in the repository path will spoil the Maven build due to some limitations in the toolchain. Thus, you should provide a _settings.xml_ file with an entry similar to the following:
       ```
       <localRepository>C:/maven_repository</localRepository>
       ```
   1. Locate the target file _franca-photon.target_ in the _releng/org.franca.targetplatform_ project and open it. The target platform should be resolved now (this will take a while). After resolving is done, select _Set as target platform_ in the target platform editor window.
   1. Trigger maven build of all Franca plugins (starting from _org.franca.parent/pom.xml_, _Run As..._ from context menu).
-    * Enter _clean install_ in the _Goals_ field.
-    * If you’re located behind a proxy, ensure to have the Maven proxy configuration properly set as described in http://maven.apache.org/guides/mini/guide-proxies.html
-    * If you get an out of memory error during build, jump to the _JRE_ tab and add _-Xmx256m_ in the _VM arguments_ field.
+     * Enter _clean install_ in the _Goals_ field.
+     * If you’re located behind a proxy, ensure to have the Maven proxy configuration properly set as described in http://maven.apache.org/guides/mini/guide-proxies.html
+     * If you get an out of memory error during build, jump to the _JRE_ tab and add _-Xmx256m_ in the _VM arguments_ field.
 field.
   1. Start an _Eclipse Runtime Instance_ and import the _org.franca.examples.basic_ project to its workspace.
-    * In order to do this, use one of the launch configurations in the _launch_ folder of the _plugins/org.franca.dsl.ui_ plug-in.
-    * Be sure you’ve updated your package explorer view. In order to do that, select all _org.franca.`*`_ projects and update them via F5
-    * Right click on _org.franca.core_ to get the context menu and then call _1 Eclipse Application_ from _Run As..._
+     * In order to do this, use one of the launch configurations in the _launch_ folder of the _plugins/org.franca.dsl.ui_ plug-in.
+     * Be sure you’ve updated your package explorer view. In order to do that, select all _org.franca.`*`_ projects and update them via F5
+     * Right click on _org.franca.core_ to get the context menu and then call _1 Eclipse Application_ from _Run As..._
   1. The Franca IDL editor should be available now, the generators from the example project should run properly.
 
 
