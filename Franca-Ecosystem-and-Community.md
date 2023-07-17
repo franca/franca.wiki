@@ -7,6 +7,6 @@ Currently, it is only a start and should be grown over time.
 * [CommonAPI C++ generator framework](https://github.com/orgs/COVESA/repositories?q=capicxx&type=all&language=&sort=)
 * [FARACON](https://github.com/COVESA/franca_ara_tools) - Converter from Adaptive AUTOSAR to Franca IDL and vice versa
 * [ROS to fidl converter](https://github.com/miketsukerman/vsomeip-ros-bridge/tree/master/src/franca2ros)
-* [PyFranca - Franca IDL implementation in Python](https://github.com/zayfod/pyfranca)
+* [PyFranca](https://github.com/zayfod/pyfranca) - Franca IDL implementation in Python
 
 
