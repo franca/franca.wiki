@@ -20,6 +20,10 @@ Franca forum at Google Groups, see http://groups.google.com/group/franca-framewo
 
 Franca developers may have a look at [Install Franca sources](https://github.com/franca/franca/wiki/Franca-Install-Sources-For-Dev).
 
+## Franca Ecosystem and Community ##
+
+There is a list of Franca-related tools built by the community [here](https://github.com/franca/franca/wiki/Franca-Ecosystem-and-Community).
+
 ## Misc ##
 
 There is an [online Franca presentation](https://projects.itemis.de/html/web-presentations/kbi/std/franca_std/) available.
